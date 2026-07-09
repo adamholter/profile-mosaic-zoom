@@ -1,0 +1,37 @@
+{
+  "name": "profile-mosaic-zoom-video",
+  "version": "1.0.0",
+  "description": "A resource-efficient Remotion pipeline for zooming from a video tile through a 2,601-image mosaic into a profile picture.",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adamholtergmailcom/profile-mosaic-zoom.git"
+  },
+  "keywords": [
+    "remotion",
+    "image-mosaic",
+    "video-processing",
+    "creative-coding",
+    "prompt-engineering"
+  ],
+  "type": "module",
+  "scripts": {
+    "assets": "nice -n 15 python3 scripts/build_assets.py",
+    "typecheck": "tsc --noEmit",
+    "render": "nice -n 10 remotion render src/index.ts MosaicZoom out/profile-mosaic-zoom-v2.mp4 --codec=h264 --hardware-acceleration=if-possible --concurrency=1 --video-bitrate=6M --audio-codec=aac --audio-bitrate=192k --pixel-format=yuv420p --overwrite",
+    "contact-sheet": "node scripts/make_contact_sheet.cjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.484",
+    "@remotion/media": "4.0.484",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.484"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "@types/react-dom": "19.1.6",
+    "typescript": "5.8.3"
+  }
+}

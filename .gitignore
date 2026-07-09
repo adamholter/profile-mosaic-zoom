@@ -1,0 +1,16 @@
+node_modules/
+out/
+public/assets/generated/
+public/assets/firstvid.mp4
+input/
+.DS_Store
+**/.DS_Store
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
