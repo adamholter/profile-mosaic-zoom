@@ -12,7 +12,8 @@ open as the code.
 
 [![Animated preview of the profile mosaic zoom](media/profile-mosaic-zoom-preview.gif)](media/profile-mosaic-zoom.mp4)
 
-**[Watch or download the 13-second MP4 with audio →](media/profile-mosaic-zoom.mp4)**
+**[Watch the repository MP4 →](media/profile-mosaic-zoom.mp4)** ·
+**[Download the release MP4 with audio →](https://github.com/adamholter/profile-mosaic-zoom/releases/download/v1.0.0/profile-mosaic-zoom.mp4)**
 
 GitHub README playback for repository-relative MP4 files is inconsistent, so
 the animated preview links to the full video. The MP4 is also attached to the
